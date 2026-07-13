@@ -1,0 +1,4 @@
+﻿cryptography==41.0.7
+pycryptodome==3.19.0
+flask==2.3.3
+requests==2.31.0
